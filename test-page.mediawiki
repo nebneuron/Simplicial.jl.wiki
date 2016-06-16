@@ -1,0 +1,5 @@
+a ``codeword'' $\sigma$ is a subset 
+$$\sigma\subset [n]\od \{1,\dots,n\},$$ 
+of $n$ neurons that are active at a given point of time\footnote{Note that this notion of neural code describes only the set of possible response patterns of a network, but does not include the ``dictionary'' of relationships between response patterns and network inputs.}.
+Stimuli are encoded by a population of neurons via a {\it combinatorial code} $\C$, a collection of codewords 
+$$\C \subset 2^{[n]} \od \{\text{all subsets of }[n]\}.$$

@@ -1,6 +1,6 @@
 Package Simplicial can handle the following data types: 
 
-Comb Codes
+Combinatorial  Codes 
 
 Simplicial Complexes
 

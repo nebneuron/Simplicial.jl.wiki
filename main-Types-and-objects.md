@@ -9,3 +9,5 @@ Directed Complexes
 Filtrations of Simplicial Complexes
 
 Filtrations of Simplicial Complexes
+
+Persistence diagrams
